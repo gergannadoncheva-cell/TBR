@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My TBR Shelf</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TBR Shelf">
+<meta name="theme-color" content="#dca95f">
+<style>
+:root{--bg:#fbf5ea;--card:#fffdf8;--ink:#2a1a10;--soft:#7a6252;--line:#e8d8bf;--caramel:#a9662a;--read:#9b948d;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "DM Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--caramel);outline-offset:2px}
+[hidden]{display:none!important}
+.print{background:#dca95f url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20fill%3D%22%23dca95f%22/%3E%3Cpath%20d%3D%22M24.5%2017.8Q26.7%2022.8%2022.3%2026.6Q18.0%2030.4%2014.6%2032.8Q11.3%2035.1%205.9%2033.2Q0.4%2031.2%200.9%2027.0Q1.5%2022.8%201.4%2018.9Q1.3%2015.0%206.3%2013.2Q11.3%2011.4%2016.8%2012.1Q22.2%2012.9%2024.5%2017.8Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M22.9%2033.4Q16.5%2042.5%206.4%2037.7%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-1.3%2032.1Q-8.9%2020.7%201.0%2011.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M12.4%207.3Q24.5%207.4%2026.5%2019.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M24.5%20257.8Q26.7%20262.8%2022.3%20266.6Q18.0%20270.4%2014.6%20272.8Q11.3%20275.1%205.9%20273.2Q0.4%20271.2%200.9%20267.0Q1.5%20262.8%201.4%20258.9Q1.3%20255.0%206.3%20253.2Q11.3%20251.4%2016.8%20252.1Q22.2%20252.9%2024.5%20257.8Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M22.9%20273.4Q16.5%20282.5%206.4%20277.7%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-1.3%20272.1Q-8.9%20260.7%201.0%20251.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M12.4%20247.3Q24.5%20247.4%2026.5%20259.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M264.5%2017.8Q266.7%2022.8%20262.3%2026.6Q258.0%2030.4%20254.6%2032.8Q251.3%2035.1%20245.9%2033.2Q240.4%2031.2%20240.9%2027.0Q241.5%2022.8%20241.4%2018.9Q241.3%2015.0%20246.3%2013.2Q251.3%2011.4%20256.8%2012.1Q262.2%2012.9%20264.5%2017.8Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M262.9%2033.4Q256.5%2042.5%20246.4%2037.7%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M238.7%2032.1Q231.1%2020.7%20241.0%2011.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M252.4%207.3Q264.5%207.4%20266.5%2019.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M264.5%20257.8Q266.7%20262.8%20262.3%20266.6Q258.0%20270.4%20254.6%20272.8Q251.3%20275.1%20245.9%20273.2Q240.4%20271.2%20240.9%20267.0Q241.5%20262.8%20241.4%20258.9Q241.3%20255.0%20246.3%20253.2Q251.3%20251.4%20256.8%20252.1Q262.2%20252.9%20264.5%20257.8Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M262.9%20273.4Q256.5%20282.5%20246.4%20277.7%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M238.7%20272.1Q231.1%20260.7%20241.0%20251.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M252.4%20247.3Q264.5%20247.4%20266.5%20259.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M79.2%2017.2Q80.6%2022.1%2079.3%2025.9Q77.9%2029.7%2074.7%2030.8Q71.5%2032.0%2066.6%2031.6Q61.8%2031.2%2061.6%2026.6Q61.5%2022.1%2063.1%2018.4Q64.8%2014.6%2068.1%2012.4Q71.5%2010.2%2074.7%2011.2Q77.8%2012.3%2079.2%2017.2Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M74.7%2035.7Q65.4%2039.2%2060.4%2030.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M57.6%2021.2Q57.2%2011.1%2067.1%208.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.2%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M75.7%208.8Q86.6%2012.0%2085.4%2023.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M79.2%20257.2Q80.6%20262.1%2079.3%20265.9Q77.9%20269.7%2074.7%20270.8Q71.5%20272.0%2066.6%20271.6Q61.8%20271.2%2061.6%20266.6Q61.5%20262.1%2063.1%20258.4Q64.8%20254.6%2068.1%20252.4Q71.5%20250.2%2074.7%20251.2Q77.8%20252.3%2079.2%20257.2Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M74.7%20275.7Q65.4%20279.2%2060.4%20270.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M57.6%20261.2Q57.2%20251.1%2067.1%20248.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.2%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M75.7%20248.8Q86.6%20252.0%2085.4%20263.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M136.3%2017.3Q138.2%2022.2%20137.8%2026.1Q137.4%2030.1%20132.5%2032.8Q127.6%2035.6%20124.2%2032.2Q120.9%2028.8%20117.4%2025.5Q114.0%2022.2%20117.3%2018.8Q120.6%2015.4%20124.1%2011.9Q127.6%208.4%20131.0%2010.4Q134.4%2012.4%20136.3%2017.3Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M138.0%2012.6Q145.9%2021.0%20139.1%2030.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M132.0%2035.6Q124.0%2040.2%20118.4%2032.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%227.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M113.7%2024.7Q111.7%2012.8%20123.0%208.8%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M136.3%20257.3Q138.2%20262.2%20137.8%20266.1Q137.4%20270.1%20132.5%20272.8Q127.6%20275.6%20124.2%20272.2Q120.9%20268.8%20117.4%20265.5Q114.0%20262.2%20117.3%20258.8Q120.6%20255.4%20124.1%20251.9Q127.6%20248.4%20131.0%20250.4Q134.4%20252.4%20136.3%20257.3Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M138.0%20252.6Q145.9%20261.0%20139.1%20270.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M132.0%20275.6Q124.0%20280.2%20118.4%20272.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%227.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M113.7%20264.7Q111.7%20252.8%20123.0%20248.8%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M204.8%2013.6Q206.6%2016.3%20204.3%2020.2Q202.0%2024.2%20199.1%2024.6Q196.1%2025.0%20192.5%2024.8Q188.8%2024.6%20187.2%2020.5Q185.5%2016.3%20186.5%2013.3Q187.5%2010.3%20191.8%208.9Q196.1%207.5%20199.5%209.1Q203.0%2010.8%20204.8%2013.6Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M201.7%2027.5Q193.7%2032.4%20187.5%2025.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M183.8%2018.4Q181.4%209.4%20189.9%205.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M201.2%204.9Q210.7%209.2%20208.2%2019.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M204.8%20253.6Q206.6%20256.3%20204.3%20260.2Q202.0%20264.2%20199.1%20264.6Q196.1%20265.0%20192.5%20264.8Q188.8%20264.6%20187.2%20260.5Q185.5%20256.3%20186.5%20253.3Q187.5%20250.3%20191.8%20248.9Q196.1%20247.5%20199.5%20249.1Q203.0%20250.8%20204.8%20253.6Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M201.7%20267.5Q193.7%20272.4%20187.5%20265.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M183.8%20258.4Q181.4%20249.4%20189.9%20245.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M201.2%20244.9Q210.7%20249.2%20208.2%20259.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M45.6%2081.4Q45.8%2086.3%2044.1%2091.3Q42.5%2096.2%2039.4%2098.4Q36.3%20100.6%2033.2%2097.8Q30.0%2095.1%2027.4%2090.7Q24.8%2086.3%2026.8%2081.2Q28.8%2076.1%2032.5%2075.3Q36.3%2074.5%2040.8%2075.5Q45.4%2076.5%2045.6%2081.4Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M35.1%2071.9Q47.3%2071.1%2050.3%2083.0%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%227.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M47.4%2095.5Q41.4%20104.4%2031.6%20100.0%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.8%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M22.6%2091.0Q19.2%2078.4%2031.0%2072.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.2%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M107.4%2083.5Q110.5%2088.8%20107.8%2093.0Q105.1%2097.2%20100.3%2099.6Q95.6%20102.1%2092.1%20100.2Q88.5%2098.3%2084.2%2093.5Q79.8%2088.8%2082.7%2084.5Q85.6%2080.3%2090.6%2077.9Q95.6%2075.6%2099.9%2076.9Q104.3%2078.3%20107.4%2083.5Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M109.3%2096.7Q102.0%20108.3%2089.3%20103.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.8%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M80.7%2094.2Q75.9%2082.9%2086.2%2076.0%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M98.8%2073.3Q111.1%2075.3%20111.4%2087.7%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%227.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M172.1%2079.6Q172.4%2083.6%20171.3%2087.2Q170.2%2090.9%20167.2%2091.2Q164.2%2091.5%20160.1%2091.2Q156.1%2090.8%20155.6%2087.2Q155.0%2083.6%20156.5%2080.0Q158.1%2076.4%20161.1%2075.5Q164.2%2074.5%20168.0%2075.0Q171.8%2075.6%20172.1%2079.6Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M172.7%2075.5Q179.3%2081.5%20174.6%2089.0%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M168.6%2094.5Q161.8%2098.8%20156.6%2092.7%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.2%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M152.4%2083.4Q153.2%2072.9%20163.7%2071.8%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-17.0%2079.9Q-16.8%2082.4%20-17.7%2085.2Q-18.6%2088.1%20-21.7%2089.6Q-24.8%2091.0%20-28.2%2089.9Q-31.6%2088.8%20-32.3%2085.6Q-33.0%2082.4%20-32.9%2079.3Q-32.7%2076.2%20-28.8%2075.8Q-24.8%2075.5%20-21.0%2076.5Q-17.2%2077.5%20-17.0%2079.9Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M-27.7%2071.5Q-18.9%2068.9%20-14.8%2077.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%224.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-14.3%2086.7Q-15.6%2093.8%20-22.8%2093.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%224.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-31.0%2091.8Q-37.8%2089.1%20-36.1%2082.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M223.0%2079.9Q223.2%2082.4%20222.3%2085.2Q221.4%2088.1%20218.3%2089.6Q215.2%2091.0%20211.8%2089.9Q208.4%2088.8%20207.7%2085.6Q207.0%2082.4%20207.1%2079.3Q207.3%2076.2%20211.2%2075.8Q215.2%2075.5%20219.0%2076.5Q222.8%2077.5%20223.0%2079.9Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M212.3%2071.5Q221.1%2068.9%20225.2%2077.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%224.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M225.7%2086.7Q224.4%2093.8%20217.2%2093.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%224.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M209.0%2091.8Q202.2%2089.1%20203.9%2082.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M14.8%20135.7Q15.0%20138.4%2014.7%20141.5Q14.4%20144.5%2011.0%20146.3Q7.7%20148.0%204.0%20147.1Q0.4%20146.1%20-0.8%20142.3Q-2.1%20138.4%20-0.3%20135.7Q1.4%20133.1%204.5%20131.3Q7.7%20129.6%2011.2%20131.3Q14.6%20133.1%2014.8%20135.7Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M6.1%20149.4Q-2.1%20149.1%20-3.2%20140.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-1.8%20132.5Q3.0%20124.7%2011.6%20127.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M17.6%20133.3Q21.7%20142.1%2013.7%20147.8%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M254.8%20135.7Q255.0%20138.4%20254.7%20141.5Q254.4%20144.5%20251.0%20146.3Q247.7%20148.0%20244.0%20147.1Q240.4%20146.1%20239.2%20142.3Q237.9%20138.4%20239.7%20135.7Q241.4%20133.1%20244.5%20131.3Q247.7%20129.6%20251.2%20131.3Q254.6%20133.1%20254.8%20135.7Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M246.1%20149.4Q237.9%20149.1%20236.8%20140.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M238.2%20132.5Q243.0%20124.7%20251.6%20127.9%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M257.6%20133.3Q261.7%20142.1%20253.7%20147.8%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M83.7%20136.2Q86.3%20141.2%2082.4%20145.4Q78.5%20149.6%2075.0%20152.7Q71.5%20155.8%2067.5%20153.0Q63.4%20150.1%2060.2%20145.6Q57.0%20141.2%2059.0%20136.9Q61.0%20132.7%2066.2%20131.8Q71.5%20130.8%2076.3%20131.0Q81.1%20131.2%2083.7%20136.2Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M61.9%20129.4Q72.1%20121.4%2081.8%20130.0%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M86.6%20142.6Q84.0%20156.5%2069.8%20156.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%227.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M59.6%20150.7Q51.8%20139.9%2060.9%20130.2%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M141.8%20140.8Q145.0%20144.0%20141.6%20147.7Q138.3%20151.4%20135.3%20153.8Q132.3%20156.2%20128.5%20153.0Q124.7%20149.8%20122.2%20146.9Q119.8%20144.0%20121.6%20140.8Q123.5%20137.6%20127.9%20134.6Q132.3%20131.6%20135.4%20134.6Q138.5%20137.7%20141.8%20140.8Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M118.8%20142.6Q120.3%20131.1%20131.8%20130.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M142.0%20134.6Q149.8%20144.3%20141.6%20153.7%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M130.1%20157.3Q121.1%20157.5%20119.6%20148.6%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M202.3%20138.4Q203.1%20141.4%20202.5%20144.9Q201.8%20148.5%20198.0%20150.1Q194.3%20151.6%20191.1%20149.8Q187.9%20148.0%20185.3%20144.7Q182.7%20141.4%20185.5%20137.3Q188.3%20133.2%20191.3%20132.3Q194.3%20131.4%20197.9%20133.4Q201.5%20135.4%20202.3%20138.4Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M182.2%20138.7Q183.9%20129.0%20193.7%20129.0%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M200.9%20130.9Q210.0%20138.0%20204.7%20148.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.5%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M197.4%20153.4Q186.8%20155.7%20182.6%20145.6%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M59.3%20204.4Q62.3%20208.9%2060.0%20213.1Q57.7%20217.2%2053.3%20220.4Q49.0%20223.7%2045.2%20220.5Q41.4%20217.4%2040.2%20213.2Q39.1%20208.9%2039.0%20203.8Q39.0%20198.6%2044.0%20198.3Q49.0%20197.9%2052.6%20198.9Q56.2%20199.8%2059.3%20204.4Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M62.5%20202.0Q68.7%20210.2%2061.5%20217.6%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%227.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M54.3%20223.2Q45.0%20228.3%2038.5%20220.0%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M33.8%20208.5Q32.9%20197.4%2043.8%20194.7%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.3%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M112.5%20195.9Q112.7%20199.4%20111.6%20202.9Q110.5%20206.3%20107.7%20207.0Q104.9%20207.7%20101.4%20206.9Q97.9%20206.1%2096.9%20202.7Q95.8%20199.4%2096.9%20196.6Q97.9%20193.7%20101.4%20191.4Q104.9%20189.1%20108.6%20190.7Q112.3%20192.4%20112.5%20195.9Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M112.1%20189.6Q120.2%20195.4%20116.0%20204.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%226.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M110.3%20210.3Q100.8%20214.7%2094.8%20206.1%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M93.4%20195.5Q95.4%20186.8%20104.3%20187.3%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M167.3%20192.4Q169.2%20196.0%20169.2%20199.4Q169.1%20202.8%20164.1%20206.0Q159.0%20209.2%20155.4%20205.9Q151.7%20202.7%20148.4%20199.3Q145.2%20196.0%20147.3%20192.6Q149.4%20189.2%20154.2%20186.1Q159.0%20183.0%20162.2%20185.9Q165.4%20188.8%20167.3%20192.4Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M152.9%20182.5Q165.6%20177.8%20172.4%20189.5%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%227.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M173.6%20198.8Q171.9%20210.4%20160.2%20210.8%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%227.1%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M149.5%20207.3Q140.0%20199.2%20146.3%20188.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.8%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-11.7%20202.7Q-11.1%20206.9%20-11.5%20210.5Q-11.9%20214.2%20-15.6%20214.8Q-19.4%20215.4%20-22.5%20214.2Q-25.6%20213.1%20-28.5%20210.0Q-31.5%20206.9%20-29.9%20203.9Q-28.3%20201.0%20-23.8%20197.6Q-19.4%20194.2%20-15.8%20196.4Q-12.2%20198.6%20-11.7%20202.7Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M-25.4%20218.3Q-34.5%20214.2%20-32.1%20204.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-27.0%20196.4Q-18.5%20190.1%20-10.8%20197.2%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%224.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-6.5%20206.9Q-7.2%20218.4%20-18.6%20219.8%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M228.3%20202.7Q228.9%20206.9%20228.5%20210.5Q228.1%20214.2%20224.4%20214.8Q220.6%20215.4%20217.5%20214.2Q214.4%20213.1%20211.5%20210.0Q208.5%20206.9%20210.1%20203.9Q211.7%20201.0%20216.2%20197.6Q220.6%20194.2%20224.2%20196.4Q227.8%20198.6%20228.3%20202.7Z%22%20fill%3D%22%23b9772f%22/%3E%3Cpath%20d%3D%22M214.6%20218.3Q205.5%20214.2%20207.9%20204.4%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M213.0%20196.4Q221.5%20190.1%20229.2%20197.2%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%224.7%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M233.5%20206.9Q232.8%20218.4%20221.4%20219.8%22%20fill%3D%22none%22%20stroke%3D%22%232a1a10%22%20stroke-width%3D%225.0%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M52.1%2041.3Q52.6%2043.6%2052.2%2045.6Q51.8%2047.5%2049.3%2046.7Q46.8%2045.9%2047.3%2043.7Q47.9%2041.4%2049.7%2040.2Q51.6%2039.0%2052.1%2041.3Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M192.9%2063.0Q194.7%2064.9%20192.9%2066.8Q191.2%2068.7%20188.0%2068.4Q184.9%2068.2%20185.2%2065.0Q185.5%2061.8%20188.3%2061.4Q191.1%2061.1%20192.9%2063.0Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M172.7%2020.4Q173.9%2022.1%20172.7%2023.8Q171.6%2025.4%20169.8%2024.5Q167.9%2023.6%20167.6%2021.8Q167.3%2020.0%20169.4%2019.3Q171.6%2018.7%20172.7%2020.4Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M97.4%20232.6Q99.2%20234.0%2097.8%20235.1Q96.4%20236.2%2094.0%20236.4Q91.5%20236.6%2091.9%20234.3Q92.4%20231.9%2094.0%20231.6Q95.6%20231.3%2097.4%20232.6Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M229.7%20133.9Q231.5%20135.5%20229.5%20137.8Q227.4%20140.1%20224.8%20138.6Q222.1%20137.2%20221.9%20135.4Q221.6%20133.6%20224.7%20133.0Q227.9%20132.4%20229.7%20133.9Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M21.5%20220.6Q22.8%20221.5%2021.5%20222.8Q20.3%20224.2%2018.3%20223.9Q16.3%20223.6%2016.7%20221.4Q17.1%20219.2%2018.7%20219.4Q20.2%20219.6%2021.5%20220.6Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M44.4%20175.9Q46.0%20178.1%2044.2%20180.2Q42.4%20182.4%2040.2%20180.9Q38.1%20179.3%2038.1%20177.8Q38.2%20176.2%2040.4%20175.0Q42.7%20173.8%2044.4%20175.9Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M222.6%20169.6Q224.5%20170.8%20222.6%20171.9Q220.8%20173.0%20218.7%20172.9Q216.6%20172.7%20217.1%20171.1Q217.6%20169.5%20219.2%20169.0Q220.8%20168.5%20222.6%20169.6Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M108.8%20157.2Q109.7%20158.3%20108.8%20160.3Q108.0%20162.2%20106.1%20161.7Q104.1%20161.1%20103.7%20158.5Q103.2%20155.9%20105.5%20156.0Q107.8%20156.0%20108.8%20157.2Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M211.7%20182.4Q212.9%20184.8%20211.9%20186.7Q210.9%20188.6%20208.6%20187.9Q206.3%20187.3%20206.1%20185.2Q205.9%20183.2%20208.2%20181.5Q210.5%20179.9%20211.7%20182.4Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M69.6%20101.6Q70.3%20102.9%2069.4%20104.1Q68.5%20105.3%2066.4%20105.3Q64.3%20105.2%2064.4%20103.1Q64.4%20101.0%2066.7%20100.6Q68.9%20100.2%2069.6%20101.6Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M86.5%20174.0Q87.1%20175.8%2086.5%20178.0Q86.0%20180.2%2083.1%20178.9Q80.3%20177.7%2080.7%20175.8Q81.2%20173.8%2083.6%20173.1Q86.0%20172.3%2086.5%20174.0Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M157.0%20230.0Q158.3%20231.5%20157.3%20232.9Q156.3%20234.4%20154.5%20233.6Q152.8%20232.8%20152.2%20231.5Q151.7%20230.3%20153.7%20229.3Q155.7%20228.4%20157.0%20230.0Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M118.8%20161.2Q120.3%20162.3%20118.8%20163.9Q117.3%20165.6%20116.1%20164.7Q114.9%20163.8%20114.2%20162.0Q113.6%20160.2%20115.5%20160.2Q117.3%20160.2%20118.8%20161.2Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M89.1%20170.2Q89.8%20171.5%2089.2%20173.6Q88.6%20175.6%2086.3%20174.8Q84.0%20174.1%2084.6%20171.6Q85.1%20169.2%2086.8%20169.0Q88.4%20168.9%2089.1%20170.2Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M99.6%20217.0Q100.5%20219.1%2099.4%20220.9Q98.3%20222.7%2096.1%20222.1Q93.9%20221.4%2094.2%20218.9Q94.5%20216.5%2096.6%20215.7Q98.7%20214.9%2099.6%20217.0Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M48.5%20176.9Q49.8%20179.0%2048.7%20181.1Q47.6%20183.2%2045.1%20182.9Q42.6%20182.5%2042.5%20179.2Q42.4%20175.9%2044.8%20175.4Q47.1%20174.8%2048.5%20176.9Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M26.7%20171.6Q27.5%20174.0%2026.5%20176.5Q25.6%20178.9%2023.2%20177.5Q20.7%20176.1%2021.3%20173.5Q21.9%20171.0%2023.9%20170.0Q26.0%20169.1%2026.7%20171.6Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M229.2%20157.2Q230.4%20159.3%20229.2%20161.5Q228.0%20163.7%20226.1%20162.8Q224.1%20161.9%20223.9%20159.3Q223.6%20156.7%20225.8%20155.9Q228.1%20155.1%20229.2%20157.2Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M154.9%20123.7Q156.9%20125.4%20155.0%20126.8Q153.1%20128.1%20150.7%20128.4Q148.2%20128.6%20148.7%20126.2Q149.1%20123.7%20151.0%20122.8Q152.9%20121.9%20154.9%20123.7Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M74.2%20226.3Q74.8%20227.1%2074.1%20228.6Q73.5%20230.1%2072.2%20229.1Q71.0%20228.1%2070.8%20226.8Q70.5%20225.5%2072.1%20225.5Q73.7%20225.5%2074.2%20226.3Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M32.3%2046.6Q33.1%2048.1%2032.4%2049.2Q31.8%2050.2%2030.4%2049.9Q29.0%2049.5%2029.0%2047.7Q29.0%2046.0%2030.3%2045.6Q31.5%2045.2%2032.3%2046.6Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M194.9%20113.5Q196.3%20115.3%20194.7%20116.8Q193.1%20118.3%20191.0%20117.7Q189.0%20117.1%20189.7%20115.6Q190.4%20114.2%20192.0%20113.0Q193.6%20111.8%20194.9%20113.5Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M95.9%20124.5Q96.7%20126.3%2095.8%20127.6Q95.0%20128.9%2093.5%20128.6Q92.0%20128.3%2091.6%20126.0Q91.2%20123.7%2093.1%20123.2Q95.1%20122.6%2095.9%20124.5Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M43.7%2040.9Q44.4%2041.8%2043.6%2043.4Q42.8%2045.1%2040.6%2044.2Q38.3%2043.3%2038.8%2041.9Q39.2%2040.4%2041.1%2040.2Q43.0%2040.0%2043.7%2040.9Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M195.5%20197.3Q196.0%20198.9%20195.4%20200.3Q194.8%20201.6%20192.4%20201.5Q190.0%20201.3%20189.3%20198.8Q188.7%20196.3%20191.8%20196.0Q194.9%20195.6%20195.5%20197.3Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M188.0%2099.7Q188.9%20101.1%20187.9%20103.2Q187.0%20105.3%20184.7%20104.1Q182.4%20102.9%20182.0%20100.9Q181.5%2098.9%20184.3%2098.6Q187.1%2098.3%20188.0%2099.7Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M77.8%20110.8Q79.2%20112.5%2077.9%20114.2Q76.5%20115.9%2074.6%20115.8Q72.6%20115.7%2072.1%20112.8Q71.7%20109.9%2074.1%20109.5Q76.4%20109.2%2077.8%20110.8Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M170.2%2058.7Q171.4%2060.1%20170.4%2062.3Q169.4%2064.4%20167.5%2063.4Q165.6%2062.5%20165.5%2060.3Q165.4%2058.2%20167.2%2057.7Q169.0%2057.3%20170.2%2058.7Z%22%20fill%3D%22%232a1a10%22/%3E%3Cpath%20d%3D%22M54.3%20171.0Q55.9%20172.8%2054.3%20174.1Q52.7%20175.4%2050.6%20174.7Q48.4%20174.0%2049.1%20172.8Q49.8%20171.5%2051.2%20170.4Q52.7%20169.3%2054.3%20171.0Z%22%20fill%3D%22%232a1a10%22/%3E%3C/svg%3E");background-size:180px}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+</head>
+<body>
+<style>
+header{padding:calc(env(safe-area-inset-top) + 28px) 16px 28px;display:flex;justify-content:center}
+.plate{background:var(--card);border:1px solid var(--ink);outline:4px solid var(--card);border-radius:14px;text-align:center;padding:12px 30px}
+h1{margin:0;font:italic 600 30px/1.2 "Playfair Display",Georgia,serif}
+#count{margin:2px 0 0;color:var(--soft);font-size:14px}
+</style>
+<header class="print"><div class="plate"><h1>My TBR Shelf</h1><p id="count">Opening your list…</p></div></header>
+<style>
+main{padding-top:14px!important;padding-bottom:calc(env(safe-area-inset-bottom) + 100px)!important}
+#notice{background:#fff0d6;border:1px solid var(--caramel);border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:14px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+h2{margin:0}
+.head{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;padding:14px;text-align:left;font:600 19px "Playfair Display",Georgia,serif}
+.head span.n{margin-left:auto;font:500 13px "DM Sans",sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:1px 10px}
+.head::after{content:"";width:8px;height:8px;border:solid var(--caramel);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.head[aria-expanded=true]::after{transform:rotate(45deg)}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:flex-start;gap:4px;border-top:1px solid var(--line);padding:8px 6px}
+.tick{flex:none;width:44px;height:44px;border:0;background:none;display:grid;place-items:center;padding:0}
+.tick i{width:24px;height:24px;border-radius:50%;border:2px solid var(--caramel);display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff}
+.tick[aria-pressed=true] i{background:var(--read);border-color:var(--read)}
+.info{flex:1;min-width:0;background:none;border:0;text-align:left;padding:3px 0;overflow-wrap:anywhere}
+.info b{display:block;font-weight:700}
+.info small{display:block;color:var(--soft);font-size:14px}
+li.read .info,li.read .info small{color:var(--read);font-style:italic;text-decoration:line-through}
+.edit{flex:none;min-width:48px;height:44px;border:0;background:none;color:var(--caramel);font-size:14px;font-weight:500}
+.add{width:100%;border:0;border-top:1px dashed var(--line);background:none;color:var(--caramel);font-weight:700;padding:12px}
+.fab{position:fixed;right:max(16px,calc(50% - 304px));bottom:calc(env(safe-area-inset-bottom) + 18px);background:var(--ink);color:#fff;border:3px solid #dca95f;border-radius:99px;padding:13px 22px;font-weight:700;box-shadow:0 6px 18px #2a1a1055}
+</style>
+<main class="wrap"><p id="notice" role="alert" hidden></p><div id="shelves"></div>
+<div class="backup"><p>Your books are saved on this device only. Back up now and then.</p>
+<button type="button" id="backup">Back up</button><button type="button" id="restore">Restore</button>
+<input type="file" id="file" accept=".json,application/json" hidden></div></main>
+<button class="fab" id="fab" type="button">+ Add book</button>
+<style>
+.backup{text-align:center;color:var(--soft);font-size:14px;margin-top:22px}
+.backup button{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 18px;margin:0 4px;color:var(--caramel);font-weight:700}
+#veil{position:fixed;inset:0;background:#2a1a1099;display:flex;align-items:flex-end;justify-content:center;z-index:2}
+@media (min-width:600px){#veil{align-items:center}}
+form{background:var(--card);width:100%;max-width:460px;max-height:92%;overflow-y:auto;border-radius:18px 18px 0 0;padding:0 0 calc(env(safe-area-inset-bottom) + 16px)}
+@media (min-width:600px){form{border-radius:18px}}
+form .print{height:14px}
+.fields{padding:14px 18px 0;display:grid;gap:12px}
+.fields h3{margin:0;font:600 22px "Playfair Display",Georgia,serif}
+label{display:grid;gap:4px;font-size:14px;font-weight:500;min-width:0}
+input,select{width:100%;min-width:0;min-height:46px;font-size:16px;font-weight:400;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;-webkit-appearance:none;appearance:none}
+.row{display:flex;gap:8px}
+.btn{border:1px solid var(--line);background:none;border-radius:10px;padding:11px 14px;font-weight:500}
+.btn.main{flex:1;background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.danger{color:#a32d1e}
+#formError{color:#a32d1e;margin:0;font-size:14px}
+</style>
+<div id="veil" hidden>
+<form id="form" role="dialog" aria-modal="true" aria-labelledby="formTitle" autocomplete="off">
+<div class="print"></div>
+<div class="fields">
+<h3 id="formTitle">Add book</h3>
+<label>Book title<input id="title" required maxlength="200"></label>
+<label>Author<input id="author" maxlength="200"></label>
+<label>Release date (optional)<span class="row"><input id="date" type="date"><button type="button" class="btn" id="clearDate">Clear</button></span></label>
+<label>Section<select id="section"></select></label>
+<p id="formError" role="alert" hidden></p>
+<div class="row"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn main" id="save">Save book</button></div>
+<button type="button" class="btn danger" id="del" hidden>Delete book</button>
+</div>
+</form>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const SECTIONS=[["released","Released"],...MONTHS.map((m,i)=>["2027-"+String(i+1).padStart(2,"0"),m+" 2027"]),["tba","TBA"]];
+const pad=n=>String(n).padStart(2,"0");
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())};
+const autoSection=date=>!date?"tba":date.startsWith("2027-")?date.slice(0,7):date<=today()?"released":"tba";
+const sectionOf=b=>SECTIONS.some(s=>s[0]===b.section)?b.section:autoSection(b.date);
+const pretty=d=>d?new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"No date yet";
+
+let books=[],editing=null,sure=false,open;
+try{open=new Set(JSON.parse(localStorage.getItem("tbr-open")))}catch(e){}
+if(!open||!open.size){const m=today().slice(0,7);open=new Set(["released",m.startsWith("2027")?m:"2027-01"])}
+const KEY="tbr-books";
+let broken=false;
+const clean=list=>list.filter(b=>b&&typeof b.title==="string"&&b.title.trim()&&b.id).map(b=>({id:String(b.id),title:b.title,author:String(b.author||""),date:/^\d{4}-\d\d-\d\d$/.test(b.date)?b.date:"",section:String(b.section||""),read:!!b.read}));
+function load(){
+  try{const raw=localStorage.getItem(KEY);if(raw)books=clean(JSON.parse(raw))}
+  catch(e){broken=true}
+}
+function commit(next){
+  if(broken)return false;
+  try{localStorage.setItem(KEY,JSON.stringify(next))}catch(e){return false}
+  books=next;render();return true;
+}
+
+function el(tag,props,...kids){const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e}
+const say=msg=>{$("notice").textContent=msg;$("notice").hidden=!msg};
+
+function render(){
+  const root=$("shelves");root.replaceChildren();
+  for(const [key,name] of SECTIONS){
+    const list=books.filter(b=>sectionOf(b)===key).sort((a,b)=>(a.date||"9999").localeCompare(b.date||"9999")||a.title.localeCompare(b.title));
+    const isOpen=open.has(key);
+    const head=el("button",{type:"button",className:"head"},name,el("span",{className:"n",textContent:list.length}));
+    head.setAttribute("aria-expanded",isOpen);
+    head.onclick=()=>{open.has(key)?open.delete(key):open.add(key);try{localStorage.setItem("tbr-open",JSON.stringify([...open]))}catch(e){}render()};
+    const sec=el("section",{},el("h2",{},head));
+    if(isOpen){
+      const ul=el("ul");
+      for(const b of list){
+        const tick=el("button",{type:"button",className:"tick"},el("i",{textContent:b.read?"✓":""}));
+        tick.setAttribute("aria-pressed",!!b.read);
+        tick.setAttribute("aria-label",(b.read?"Mark as unread: ":"Mark as read: ")+b.title);
+        tick.onclick=()=>toggle(b);
+        const out=key!=="released"&&b.date&&b.date<=today()&&!b.read;
+        const info=el("button",{type:"button",className:"info",onclick:()=>openForm(b)},
+          el("b",{textContent:b.title}),
+          el("small",{textContent:b.author||"Unknown author"}),
+          el("small",{textContent:pretty(b.date)+(out?" · Out now":"")}));
+        ul.append(el("li",{className:b.read?"read":""},tick,info,el("button",{type:"button",className:"edit",textContent:"Edit",onclick:()=>openForm(b)})));
+      }
+      sec.append(ul,el("button",{type:"button",className:"add",textContent:"+ Add to "+name,onclick:()=>openForm(null,key)}));
+    }
+    root.append(sec);
+  }
+  {const r=books.filter(b=>b.read).length;$("count").textContent=(books.length-r)+" to read · "+r+" read"}
+}
+
+function toggle(b){
+  say(commit(books.map(x=>x.id===b.id?{...x,read:!x.read}:x))?"":"That change didn't save on this phone.");
+}
+
+function openForm(b,key){
+  editing=b?b.id:null;sure=false;
+  $("formTitle").textContent=b?"Edit book":"Add book";
+  $("title").value=b?b.title:"";$("author").value=b?b.author||"":"";$("date").value=b?b.date||"":"";
+  $("section").value=b?sectionOf(b):key||"tba";
+  $("section").dataset.touched=b||key?"1":"";
+  $("del").hidden=!b;$("del").textContent="Delete book";$("formError").hidden=true;
+  $("veil").hidden=false;document.body.style.overflow="hidden";
+  if(!b)$("title").focus();
+}
+function closeForm(){$("veil").hidden=true;document.body.style.overflow="";editing=null}
+const fail=msg=>{$("formError").textContent=msg;$("formError").hidden=false};
+
+for(const [v,n] of SECTIONS)$("section").append(el("option",{value:v,textContent:n}));
+$("fab").onclick=()=>openForm(null);
+$("cancel").onclick=closeForm;
+$("veil").onclick=e=>{if(e.target===$("veil"))closeForm()};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("veil").hidden)closeForm()});
+$("date").onchange=()=>{if($("date").value){$("section").value=autoSection($("date").value)}};
+$("clearDate").onclick=()=>{$("date").value=""};
+$("section").onchange=()=>{$("section").dataset.touched="1"};
+
+$("form").onsubmit=async e=>{
+  e.preventDefault();
+  const title=$("title").value.trim();
+  if(!title)return fail("Add a book title first.");
+  const old=books.find(b=>b.id===editing);
+  const id=editing||Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  const data={id,title,author:$("author").value.trim(),date:$("date").value,section:$("section").value,read:old?old.read:false};
+  open.add(data.section);
+  if(!commit(old?books.map(x=>x.id===id?data:x):[...books,data]))return fail("Couldn't save on this phone. Check that storage isn't full or blocked.");
+  closeForm();say("");
+};
+$("del").onclick=()=>{
+  if(!sure){sure=true;$("del").textContent="Tap again to delete for good";return}
+  if(commit(books.filter(x=>x.id!==editing)))closeForm();else fail("Couldn't delete. Try again.");
+};
+
+$("backup").onclick=async()=>{
+  const file=new File([JSON.stringify(books,null,1)],"tbr-backup-"+today()+".json",{type:"application/json"});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){
+    try{await navigator.share({files:[file]});return}catch(e){if(e.name==="AbortError")return}
+  }
+  const url=URL.createObjectURL(file);el("a",{href:url,download:file.name}).click();setTimeout(()=>URL.revokeObjectURL(url),5000);
+};
+$("restore").onclick=()=>$("file").click();
+$("file").onchange=async()=>{
+  const f=$("file").files[0];$("file").value="";if(!f)return;
+  try{
+    const found=clean(JSON.parse(await f.text()));
+    if(!found.length)throw 0;
+    const all=new Map(books.map(b=>[b.id,b]));found.forEach(b=>all.set(b.id,b));
+    if(!commit([...all.values()]))throw 0;
+    say("Restored "+found.length+(found.length===1?" book.":" books."));
+  }catch(e){say("Couldn't restore that file. Choose a TBR backup file.")}
+  scrollTo(0,0);
+};
+
+load();render();
+if(broken)say("Your saved list couldn't be read, so changes are turned off to protect it.");
+navigator.storage?.persist?.();
+addEventListener("visibilitychange",()=>{if(!document.hidden)render()});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
